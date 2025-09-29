@@ -1,0 +1,102 @@
+{
+  "current_risk": {
+    "total_locations": 18,
+    "hotspots_identified": 1,
+    "risk_distribution": {
+      "Medium": 11,
+      "Low": 4,
+      "High": 2,
+      "Very High": 1
+    },
+    "highest_risk_areas": [
+      {
+        "LGA": "Owo",
+        "Enhanced_Risk_Category": "Very High",
+        "Composite_Risk_Score": 0.7892726201002063
+      },
+      {
+        "LGA": "Akoko South West",
+        "Enhanced_Risk_Category": "High",
+        "Composite_Risk_Score": 0.49958757708768364
+      },
+      {
+        "LGA": "Akure South",
+        "Enhanced_Risk_Category": "High",
+        "Composite_Risk_Score": 0.4922746501449037
+      },
+      {
+        "LGA": "Akure North",
+        "Enhanced_Risk_Category": "Medium",
+        "Composite_Risk_Score": 0.39009402129945475
+      },
+      {
+        "LGA": "Ose",
+        "Enhanced_Risk_Category": "Medium",
+        "Composite_Risk_Score": 0.38337980829080043
+      }
+    ]
+  },
+  "temporal_trends": {
+    "recent_12_weeks_trend": "increasing",
+    "peak_weeks": [
+      3.0,
+      5.0,
+      6.0
+    ],
+    "seasonal_pattern": "dry_season_peak",
+    "dry_season_average": 1.59,
+    "wet_season_average": 0.63
+  },
+  "predictions": {
+    "next_4_weeks_total": 112.5,
+    "weekly_predictions": {
+      "1": {
+        "sum": 25.5,
+        "mean": 1.42,
+        "std": 3.24
+      },
+      "2": {
+        "sum": 29.33,
+        "mean": 1.63,
+        "std": 3.46
+      },
+      "3": {
+        "sum": 30.16,
+        "mean": 1.68,
+        "std": 3.54
+      },
+      "4": {
+        "sum": 27.47,
+        "mean": 1.53,
+        "std": 3.43
+      }
+    },
+    "high_risk_predictions": [
+      "Akoko South West",
+      "Akure South",
+      "Ifedore",
+      "Ose",
+      "Owo"
+    ]
+  },
+  "recommendations": {
+    "immediate_attention": [],
+    "monitoring_required": [
+      "Owo"
+    ],
+    "predicted_hotspots": [
+      "Owo",
+      "Akure South",
+      "Akoko South West",
+      "Ose",
+      "Ifedore"
+    ]
+  },
+  "general_stats": {
+    "total_cases_analyzed": 1832,
+    "average_weekly_cases": 1.19,
+    "most_affected_lga": "Owo",
+    "analysis_period": "2019-2024",
+    "total_weeks_analyzed": 1540
+  }
+}
